@@ -61,6 +61,7 @@ export class Gameboard {
     }
   }
 
+  
   placeShipRandomly(ship) {
     let randIfHorizontally = Math.random() < 0.5;
     // let randIfHorizontally = true;
